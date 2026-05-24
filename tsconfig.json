@@ -1,0 +1,60 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",                          /* تحديد إصدار الـ JS الناتج */
+    "module": "NodeNext",                        /* نظام الموديولز الحديث المتوافق مع Node.js */
+    "moduleResolution": "NodeNext",
+    "rootDir": "./src",                          /* فولدر الكود الأساسي بتاعنا */
+    "outDir": "./dist",                          /* الفولدر اللي هيطلع فيه الكود المترجم النهائي */
+    "esModuleInterop": true,                     /* لدعم عمل import لمكتبات الـ CommonJS */
+    "forceConsistentCasingInFileNames": true,            /* التأكد من حالة الأحرف في أسماء الملفات */
+    "strict": true,                              /* تفعيل أقصى درجات حماية الأنواع (Strict Mode) */
+    "skipLibCheck": true                         /* تسريع الأداء بتخطي فحص ملفات الـ types الخارجية */
+  },
+  "include": ["src/**/*"]                        /* الملفات اللي الـ TS هيراقبها ويشغلها */
+}
+
+
+// {
+//   // Visit https://aka.ms/tsconfig to read more about this file
+//   "compilerOptions": {
+//     // File Layout
+//     // "rootDir": "./src",
+//     // "outDir": "./dist",
+
+//     // Environment Settings
+//     // See also https://aka.ms/tsconfig/module
+//     "module": "nodenext",
+//     "target": "esnext",
+//     "types": [],
+//     // For nodejs:
+//     // "lib": ["esnext"],
+//     // "types": ["node"],
+//     // and npm install -D @types/node
+
+//     // Other Outputs
+//     "sourceMap": true,
+//     "declaration": true,
+//     "declarationMap": true,
+
+//     // Stricter Typechecking Options
+//     "noUncheckedIndexedAccess": true,
+//     "exactOptionalPropertyTypes": true,
+
+//     // Style Options
+//     // "noImplicitReturns": true,
+//     // "noImplicitOverride": true,
+//     // "noUnusedLocals": true,
+//     // "noUnusedParameters": true,
+//     // "noFallthroughCasesInSwitch": true,
+//     // "noPropertyAccessFromIndexSignature": true,
+
+//     // Recommended Options
+//     "strict": true,
+//     "jsx": "react-jsx",
+//     "verbatimModuleSyntax": true,
+//     "isolatedModules": true,
+//     "noUncheckedSideEffectImports": true,
+//     "moduleDetection": "force",
+//     "skipLibCheck": true,
+//   }
+// }
